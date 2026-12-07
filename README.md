@@ -1,45 +1,18 @@
+# 💫 About Me:
+Estudante de Análise e Desenvolvimento de Sistemas (3º semestre), em Fortaleza/Ceara. Estou construindo uma base sólida em back-end com Java, com foco em entender como as coisas funcionam por baixo, e não só em usar ferramentas prontas.<br><br>Em que estou focado<br>Fundamentos de HTTP, concorrência e segurança na prática<br>Testes automatizados e código organizado em camadas<br>Documentar bem o que construo (README, decisões técnicas, limitações)<br>
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/gimoli">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=gimoli&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/gimoli">
-          <img align="center" src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=gimoli&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Most used languages</strong></h3>
-      <p align="center">
-        <a href="https://github.com/gimoli">
-          <img align="center" width="500px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gimoli&limit=2&layout=compact&langs_count=4&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Repo" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/gimoli">
-          <img align="center" src="https://github-repository-contribution-stat-green.vercel.app/api?username=gimoli&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Repo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-<br />
+<h2>Projeto em destaque</h2>
+J-WebServer<br><br>Servidor HTTP escrito do zero em Java, sem frameworks: sockets, thread pool, parser HTTP próprio, proteção contra path traversal e log de auditoria em MySQL. Inclui 19 testes JUnit, entre eles testes de integração com sockets reais. Feito em grupo na faculdade; atuei em Network Engineer / WebServer e ClientHandler.<br>
 
-<!--Contribution Graph-->
+
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+# 📊 GitHub Stats:
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=gimoli&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+
+
 <h2 alig
 
 <div align="center">
