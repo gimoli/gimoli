@@ -55,6 +55,14 @@ J-WebServer<br><br>Servidor HTTP escrito do zero em Java, sem frameworks: socket
 
 ###
 
+💌 Vamos conversar?
+<div align="center">
+
+LinkedIn Email
+
+<sub>Feito com ☕ e muitos <code>NullPointerException</code> 💜</sub>
+###
+
 <br clear="both">
 
 <div>
